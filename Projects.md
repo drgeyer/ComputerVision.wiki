@@ -1,1 +1,3 @@
-List of Projects
+# List of Projects
+
+## Final Project Proposal
